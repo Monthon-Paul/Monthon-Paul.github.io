@@ -1,10 +1,12 @@
-# Monthon-Paul.github.io
-Authors: Monthon Paul
+# Monthon Paul’s personal website
 
-Last Updated: April 28, 2024
+GitHub Pages serves this site at [monthonpaul.dev](https://monthonpaul.dev). Open `index.html` to preview it locally.
 
-## Portfolio: 
-This is a side project where I would demonstrate my skills and abilities to build a simple Website run by Github pages.
-My intention for this side Project is to help my get stated in the ideas of Frontend Development. 
-I want to test out my skills and build a strong understanding with creating my first Website. 
-It is pretty basics in term for a first time but I hope for years to come to improve the page and development.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Bio and profile links |
+| `assets/css/styles.css` | Layout and colors |
+| `assets/js/app.js` | Dark mode and saved theme preference |
+| `assets/images/profile/portrait-small.jpg` | Profile photo |
+| `assets/files/Monthon_Paul_Resume.pdf` | Downloadable résumé |
+| `CNAME` | GitHub Pages custom domain |
